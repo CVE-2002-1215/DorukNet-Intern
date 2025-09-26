@@ -44,7 +44,7 @@ The most advanced security solutions and strategies used against cyber threats i
 
 ### 🚀 Internship Takeaways
 
-This internship not only developed my skills in using simulation tools but also provided me with the opportunity to practice in scenarios closely mirroring a live ISP environment and learn the methods for securing high-traffic networks.
+This internship not only developed my skills in using simulation tools but also provided me with the opportunity to practice in scenarios a live ISP environment and learn the methods for securing high-traffic networks.
 
 ### 👤 Author
 
@@ -99,7 +99,7 @@ ISP altyapısında siber tehditlere karşı kullanılan en gelişmiş güvenlik 
 
 ### 🚀 Staj Kazanımları
 
-Bu staj süreci, bana sadece simülasyon araçlarını kullanma yeteneği kazandırmakla kalmadı, aynı zamanda canlı ISP ortamına yakın senaryolarda pratik yapma ve yüksek trafikli ağların güvenliğini sağlama yöntemlerini öğrenme imkanı sundu.
+Bu staj süreci, bana sadece simülasyon araçlarını kullanma yeteneği kazandırmakla kalmadı, aynı zamanda canlı ISP ortamında pratik yapma ve yüksek trafikli ağların güvenliğini sağlama yöntemlerini öğrenme imkanı sundu.
 
 ### 👤 Yazar
 
@@ -107,3 +107,4 @@ Bu staj süreci, bana sadece simülasyon araçlarını kullanma yeteneği kazand
 * **Staj Tarihleri:** 18.08.2025 – 12.09.2025
 
 * **LinkedIn** [https://www.linkedin.com/in/alperen-g%C3%BCltekin-4aa514205/]
+
